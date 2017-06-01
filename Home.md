@@ -1,9 +1,10 @@
-Welcome to the Javascript-new-key-equivalent wiki!
+Welcome to the ****Javascript-new-key-equivalent**** wiki!
 
 This function works as like as `new` key word in javascript.
 
 Generally, In javascript there are **three things** will be happened when new key is used 
-ex: var obj = new Add();
+
+``ex: var obj = new Add();``
 
 # Three things
 * create brand new object
