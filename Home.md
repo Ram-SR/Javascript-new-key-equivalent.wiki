@@ -2,7 +2,7 @@ Welcome to the Javascript-new-key-equivalent wiki!
 
 This function works as like as `new` key word in javascript.
 
-Generally, In javascript there are three things will be happened when new key is used 
+Generally, In javascript there are **three things** will be happened when new key is used 
 ex: var obj = new Add();
 
 # Three things
@@ -13,14 +13,23 @@ ex: var obj = new Add();
 So, for the above steps if we have a function then that will be the replacement for `new `keyword
 
 `function newKeyword() {`
+
    `if(arguments.length) {`
+
         `var args = arguments;`
+
         `var functionName = arguments[arguments.length - 1];`
+
         `args = [].pop.call(arguments);`
+
         `var object = {}; // create brand new object`
+
         `functionName.apply(object, args); // call the function with passed arguments in the scope of object`
+
         `return object; // return object into variable`
+
    `} else { //do nothing }`
+
 `}`
 
 
