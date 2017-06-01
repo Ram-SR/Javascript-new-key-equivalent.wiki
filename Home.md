@@ -26,6 +26,6 @@ So, for the above steps if we have a function then that will be the replacement 
 
 # Usage
 
-var obj = newKeyword(argumentsInto_functionName, functionName);
+`var obj = newKeyword(argumentsInto_functionName, functionName);`
 
 Pass `functionName` to which we create the object as last argument to newKeyword function, all other arguments will be taken into the arguments of `functionName` function
