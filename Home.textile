@@ -10,7 +10,7 @@ ex: var obj = new Add();
 * call the function with passed arguments in the scope of created object
 * return object into variable
 
-So, for the above steps if we have a function then that will be the replacement for `new `keyword
+So, for the above steps if we have a function then that will be the replacement for `new` keyword
 
 function newKeyword() {
    if (arguments.length) {
