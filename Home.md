@@ -2,7 +2,7 @@ Welcome to the ****Javascript-new-key-equivalent**** wiki!
 
 * [new keyword javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/new)
 
-Generally, In javascript there are **three things** will be happened when new key is used 
+Generally, In javascript there are **three things** will be happened when new keyword is used 
 
 ``ex: var obj = new Add();``
 
