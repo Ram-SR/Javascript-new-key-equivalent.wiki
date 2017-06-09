@@ -1,7 +1,5 @@
 Welcome to the ****Javascript-new-key-equivalent**** wiki!
 
-This function works as like as `new` key word in javascript.
-
 * [new keyword javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/new)
 
 Generally, In javascript there are **three things** will be happened when new key is used 
